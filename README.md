@@ -2,6 +2,10 @@
 
 A modern, Rust 2024 Edition compatible procedural macro for creating DuckDB loadable extensions.
 
+> ⚠️ **DEPRECATION NOTICE** ⚠️
+> This repository is no longer maintained and has been merged into a monorepo.
+> Future development, issues, and pull requests should be directed to: **[redraiment/cargo-duckdb-ext-tools](https://github.com/redraiment/cargo-duckdb-ext-tools)**
+
 ## Overview
 
 This crate provides the `#[duckdb_extension]` attribute macro that simplifies the creation of DuckDB loadable extensions in Rust. It serves as a modern alternative to DuckDB's official `duckdb-loadable-macros` crate, which only supports Rust 2021 Edition.

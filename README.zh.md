@@ -2,6 +2,10 @@
 
 一个现代化的、兼容 Rust 2024 Edition 的过程宏，用于创建 DuckDB 可加载扩展。
 
+> ⚠️ **废弃公告** ⚠️
+> 本仓库已停止维护，代码已合并至 Monorepo（单体仓库）中。
+> 后续的开发计划、问题反馈（Issues）及代码提交（Pull Requests）请移步至：**[redraiment/cargo-duckdb-ext-tools](https://github.com/redraiment/cargo-duckdb-ext-tools)**
+
 ## 概述
 
 本 crate 提供了 `#[duckdb_extension]` 属性宏，用于简化在 Rust 中创建 DuckDB 可加载扩展的过程。它作为 DuckDB 官方 `duckdb-loadable-macros` crate 的现代替代品，官方版本仅支持 Rust 2021 Edition。
